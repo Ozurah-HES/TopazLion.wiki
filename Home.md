@@ -8,9 +8,9 @@ L'application a été développée par [Jonas Allemann](https://github.com/Ozura
 **Topaz Lion** est fonctionnelle avec la **Version 2** de Saphir Lion ([branche "SP"](https://github.com/Ozurah-HES/SaphirLion/tree/SP) ou [Tag "v2-Rendu-SP"](https://github.com/Ozurah-HES/SaphirLion/releases/tag/v2-Rendu-SP)).
 
 # Documents
-**§§§§§§§§§§§§§§§§§§§ [TODO] §§§§§§§§§§§§§§§§§§§§§§§§§**
-**Lié au tag [`v1-Rendu-SP`]()** :
-- [Cahier des charges (PDF)]()
-- [Rapport (PDF)]()
-- [Guide d'installation (PDF)]()
+**Lié au tag [`v1-Rendu-SP`](https://github.com/Ozurah-HES/TopazLion/releases/tag/v1-Rendu-SP)** :
+- [Rapport SP (PDF)](https://github.com/Ozurah-HES/TopazLion/files/11523056/Rapport.pdf)
+- [Guide d'installation SP (PDF)](https://github.com/Ozurah-HES/TopazLion/files/11523057/Guide.installation.pdf)
+
+> Le rapport et le guide sont les mêmes que ceux présents sur le wiki de Saphir Lion (tag "v2-Rendu-SP")
 
